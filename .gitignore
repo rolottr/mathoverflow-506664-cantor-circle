@@ -1,0 +1,4 @@
+/.lake/
+/.second-kernel/
+/__pycache__/
+*.pyc

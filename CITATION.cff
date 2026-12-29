@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "MathOverflow 506664: Infinitely many Cantor-type ternary rational squares crossing the unit circle (Lean 4 proof)"
+type: software
+version: 0.1.0
+date-released: 2026-12-29
+license: Apache-2.0
+repository-code: "https://github.com/rolottr/mathoverflow-506664-cantor-circle"
+authors:
+  - family-names: Martini
+    given-names: Nicolas Fernando
+    email: nmartini.dev@gmail.com
+abstract: >-
+  A self-contained Lean 4 (v4.37.0, Mathlib v4.37.0, module system) proof of
+  Mathoverflow506664.mathoverflow_506664 from google-deepmind/formal-conjectures,
+  settling MathOverflow question 506664 affirmatively: there exist infinitely many
+  rational triples (a, c, L) with k >= 5, L = 3^(-k), base-3 expansions using only
+  digits {0, 2} starting with 200 and 202, a in [18/27, 19/27], c in [20/27, 21/27],
+  and satisfying both pairs of strict circle-crossing inequalities. The proof scales
+  a depth-26 seed cell by N = 3^26 and certifies a 158-word return cover of an
+  invariant deficit band [lo, hi] by kernel reduction, yielding strictly smaller
+  solutions indefinitely.
+keywords:
+  - MathOverflow 506664
+  - Cantor set
+  - unit circle
+  - Diophantine approximation
+  - ternary expansions
+  - Lean 4
+  - formal verification
+references:
+  - type: software
+    title: "Formal Conjectures"
+    authors:
+      - name: "Google DeepMind"
+    repository-code: "https://github.com/google-deepmind/formal-conjectures"

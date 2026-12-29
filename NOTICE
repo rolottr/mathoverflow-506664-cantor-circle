@@ -1,0 +1,31 @@
+MathOverflow 506664: Infinitely many Cantor-type ternary rational squares crossing the unit circle
+Copyright 2026 Nicolas Fernando Martini
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party notice:
+
+The definitions `Mathoverflow506664.ternary` and `Mathoverflow506664.solutions` and the
+theorem statement `Mathoverflow506664.mathoverflow_506664 : solutions.Infinite` in
+Challenge.lean, MO506664.lean, and Solution.lean are copied verbatim from
+google-deepmind/formal-conjectures, FormalConjectures/Mathoverflow/506664.lean, pinned at
+commit 2512c4587496855544953c73874432e58fa3ab6d (also identical on `main` as of
+29 December 2026):
+  https://github.com/google-deepmind/formal-conjectures/blob/2512c4587496855544953c73874432e58fa3ab6d/FormalConjectures/Mathoverflow/506664.lean
+  Git blob SHA-1: e1ba0c125e668c80820ab44e785e437a4f21a65d
+  File SHA-256:   3b0c7086d0be253c813ac2a985b903e4d14b07813a2ab4d3754f00eaae93efd1
+  Size:           3292 bytes
+  Copyright 2026 The Formal Conjectures Authors.
+  Licensed under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+A verbatim copy of the upstream file is stored at `upstream/506664.lean.txt` (not imported
+and not compiled). `scripts/verify_statements.py` checks its SHA-256 and Git blob SHA-1
+and compares the declaration blocks of `ternary`, `solutions`, and `mathoverflow_506664`
+against `Challenge.lean`, `MO506664.lean`, and `Solution.lean`. This repository imports
+`Mathlib` only and does not import `FormalConjecturesUtil`.
+
+Problem attribution: MathOverflow question 506664 ("Rational solutions to some
+inequalities"), https://mathoverflow.net/questions/506664, asked by user109015.
+
+The Lean 4 proof (`MO506664.lean`, `Solution.lean`) and verification scripts were written
+for this repository; see the section "AI involvement" in README.md.
